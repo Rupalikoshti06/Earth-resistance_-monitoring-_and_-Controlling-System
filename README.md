@@ -10,8 +10,8 @@ Op-Amp / Comparator Circuit
 DC Motor / Water Pump
 Power Supply(SMPS)
 Connecting Wires
-🔹 Working
 
+🔹 Working
 The user sets a reference resistance using a potentiometer.
 The soil resistance sensor measures the actual ground resistance and displays it on the LCD.
 
@@ -25,9 +25,9 @@ Shows SAFE message when moisture is sufficient
 Motor automatically turns ON/OFF
 
 🔹 Application
-Smart irrigation systems
-Agriculture and gardening
-Soil monitoring
+1.Smart irrigation systems
+2.Agriculture and gardening
+3.Soil monitoring
 
 🔹 Author
 Rupali
